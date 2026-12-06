@@ -1,0 +1,68 @@
+/* Fonts */
+@import url('https://fonts.googleapis.com/css2?family=Crafty+Girls&display=swap');
+
+.crafty-girls-regular {
+    font-family: "Crafty Girls", cursive;
+    font-weight: 400;
+    font-style: normal;
+}
+
+#loader {
+    position: fixed;
+    inset: 0;
+    background-color: #120a0a;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    color: white;
+}
+
+.stage {
+    display: grid;
+    place-items: center;
+}
+
+.stage > * {
+    grid-area: 1 / 1;
+}
+
+.circle {
+    width: 125px;
+    height: 125px;
+    border: 15px solid #891713;
+    border-top-color: #ffb65e;
+    border-radius: 50%;
+    position: relative;
+}
+
+.circle::before {
+    content: "";
+    position: absolute;
+    inset: -15px;
+    border-radius: 50%;
+    background: conic-gradient(transparent, #ffb65e);
+    mask: radial-gradient(farthest-side, transparent calc(100% - 15px), black 0);
+}
+
+#fox {
+    font-size: 3rem;
+    line-height: 1;
+    animation: foxspin 1s linear infinite reverse;
+}
+
+#quote {
+    font-family: "Crafty Girls", cursive;
+    font-size: 1.8rem;
+    width: 70%;
+    text-align: center;
+    line-height: 1.5;
+}
+
+@keyframes spin {
+    to { transform: rotate(360deg); }
+}
+
+@keyframes foxspin {
+    to { transform: rotate(360deg); }
+} 
